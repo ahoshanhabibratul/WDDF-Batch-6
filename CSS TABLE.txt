@@ -1,0 +1,57 @@
+   *******HTML CODE********
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="t.css">
+</head>
+<body>
+    
+   <div class="layout">
+    <div class="header1">Header</div>
+    <div class="link">link</div>
+    <div class="ca"> Cantant-Area</div>
+    <div class="ads">ads</div>
+    <div class="sidebar">Sidebar</div>
+    <div class="footer">Footer</div>
+
+
+   </div>
+   
+</body>
+</html>
+
+
+
+    ***** CSS CODE****
+.layout{
+      display: grid;
+    grid-template-columns: auto auto auto auto;
+   gap: 5px;
+   background-color: aqua;
+   padding: 5px;
+  
+    
+}
+.layout div {
+    padding: 10px;
+    text-align: center;
+   background-color: aquamarine;
+   font-size: 30px;
+}
+
+.header1{
+    grid-column: 1/span 5;
+}
+.link{
+    grid-row: 2/ span 2;
+}
+.ca{
+    grid-column: 2/ span 3;
+    grid-row: 2/ span 2;
+}
+.footer{
+        grid-column: 1/span 5;
+}
